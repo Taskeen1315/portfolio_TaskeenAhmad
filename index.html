@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taskeen Ahmad — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient background orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <!-- Custom cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">Taskeen<span> </span>Ahmad</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section id="hero">
+    <div class="wrap" style="width:100%">
+      <div class="hero-grid" id="hero-grid">
+
+        <!-- Left: Text content -->
+        <div>
+          <div class="hero-badge h-s1">
+            <span class="badge-dot"></span>
+            Available for full-time role &amp; Opportunities
+          </div>
+
+          <h1 class="hero-name">
+            <span class="h-s2">Taskeen</span>
+            <span class="line2 h-s3">Ahmad</span>
+          </h1>
+
+          <p class="hero-role h-s4">Flutter Developer · B.Tech IT</p>
+
+          <p class="hero-bio h-s5">
+            Passionate about crafting user-centric mobile applications and digital solutions that
+            solve real-world problems. I blend clean architecture with thoughtful design to build
+            products people love to use.
+          </p>
+
+          <div class="hero-actions h-s5">
+            <a href="mailto:taskeenofficial823@gmail.com" class="btn btn-fill">Get in Touch</a>
+            <a href="#projects" class="btn btn-outline">View Projects</a>
+            <a href="https://drive.google.com/file/d/1kubFJ9bgTtHdukR0C7j3uXA0ysCpNzA-/view?usp=sharing"
+               target="_blank" class="btn btn-outline2">Download CV</a>
+          </div>
+
+          <div class="hero-social h-s6">
+            <a href="https://github.com/Taskeen1315" target="_blank" class="social-link">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/taskeen-ahmad-65a6b522b/" target="_blank" class="social-link">LinkedIn ↗</a>
+            <span class="social-link" style="cursor:default">Asansol, WB, India</span>
+          </div>
+        </div>
+
+        <!-- Right: Profile card -->
+        <div class="hero-card h-s7">
+          <div class="card-top">
+            <!-- Replace 'porfolio dp.jpeg' with your actual photo filename -->
+            <div class="avatar">
+              <img src="porfolio dp.jpeg" alt="Taskeen Ahmad" />
+            </div>
+            <div class="card-name">Taskeen Ahmad</div>
+            <div class="card-sub">B.Tech Information Technology</div>
+          </div>
+
+          <div class="card-stats">
+            <div class="stat">
+              <div class="stat-n" data-count="7.83" data-dec="2">0</div>
+              <div class="stat-l">CGPA / 10</div>
+              <div class="progress-bar">
+                <div class="progress-fill" data-pct="78.3"></div>
+              </div>
+            </div>
+            <div class="stat">
+              <div class="stat-n" data-count="4" data-dec="0">0</div>
+              <div class="stat-l">Certifications</div>
+            </div>
+            <div class="stat">
+              <div class="stat-n" data-count="2025" data-dec="0">0</div>
+              <div class="stat-l">Passout Year</div>
+            </div>
+            <div class="stat">
+              <div class="stat-n">1+</div>
+              <div class="stat-l">Projects Built</div>
+            </div>
+          </div>
+
+          <div class="card-contacts">
+            <div class="card-contact-row">
+              <div class="cc-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+              </div>
+              <span class="cc-text">
+                <a href="mailto:taskeenofficial823@gmail.com">taskeenofficial823@gmail.com</a>
+              </span>
+            </div>
+            <div class="card-contact-row">
+              <div class="cc-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 012 1.18 2 2 0 014 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/>
+                </svg>
+              </div>
+              <span class="cc-text">+91-9798444823</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════ -->
+  <section id="about">
+    <div class="wrap">
+      <div class="fade-up">
+        <div class="s-tag">01 — About Me</div>
+        <h2 class="s-title">Crafting Digital<br /><em>Experiences</em></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="fade-left d1">
+          <p class="about-text">
+            I am a <strong>B.Tech Information Technology</strong> student at Asansol Engineering
+            College with a deep interest in mobile application development and software engineering.
+          </p>
+          <p class="about-text">
+            I enjoy turning complex ideas into <strong>clean, functional applications</strong> —
+            from architecting data flows to crafting pixel-perfect interfaces. I'm driven by curiosity
+            and a desire to <strong>build things that matter</strong>.
+          </p>
+          <div class="about-accent-line"></div>
+          <div class="location-badge">
+            <span class="location-dot"></span>
+            Currently based in Asansol, West Bengal, India
+          </div>
+        </div>
+
+        <div class="fade-right d2">
+          <div class="edu-section-title">Academic Timeline</div>
+          <div class="edu-timeline">
+            <div class="edu-item">
+              <div class="edu-school">Asansol Engineering College</div>
+              <div class="edu-deg">B.Tech — Information Technology</div>
+              <div class="edu-meta">
+                <span class="edu-year">2021 – Present</span>
+                <span class="edu-score">7.83 / 10 CGPA</span>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-school">TATA DAV School Jamadoba</div>
+              <div class="edu-deg">Higher Secondary · Class XII</div>
+              <div class="edu-meta">
+                <span class="edu-year">2020 – 2021</span>
+                <span class="edu-score">66%</span>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-school">Sanskriti Vidya Mandir High School</div>
+              <div class="edu-deg">Secondary · Class X</div>
+              <div class="edu-meta">
+                <span class="edu-year">2018 – 2019</span>
+                <span class="edu-score">84%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SKILLS
+  ═══════════════════════════════════════ -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="fade-up">
+        <div class="s-tag">02 — Expertise</div>
+        <h2 class="s-title">Technical <em>Skills</em></h2>
+        <p class="s-sub">Technologies and tools I work with to bring ideas to life.</p>
+      </div>
+
+      <div class="skills-layout">
+
+        <div class="skill-card fade-up d1">
+          <div class="skill-card-icon">
+            <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <div class="skill-cat">Programming Languages</div>
+          <div class="skill-tags">
+            <span class="stag">Java</span>
+            <span class="stag">Dart</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up d2">
+          <div class="skill-card-icon">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <div class="skill-cat">Frontend Web</div>
+          <div class="skill-tags">
+            <span class="stag">HTML5</span>
+            <span class="stag">CSS3</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up d3">
+          <div class="skill-card-icon">
+            <svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+          </div>
+          <div class="skill-cat">Mobile Development</div>
+          <div class="skill-tags">
+            <span class="stag">Flutter</span>
+            <span class="stag">Dart</span>
+            <span class="stag">Material UI</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up d4">
+          <div class="skill-card-icon">
+            <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <div class="skill-cat">Database</div>
+          <div class="skill-tags">
+            <span class="stag">SQL</span>
+            <span class="stag">MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up d5">
+          <div class="skill-card-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
+          </div>
+          <div class="skill-cat">Core Concepts</div>
+          <div class="skill-tags">
+            <span class="stag">OOPs</span>
+            <span class="stag">DBMS</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up d6">
+          <div class="skill-card-icon">
+            <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <div class="skill-cat">Tools &amp; Platforms</div>
+          <div class="skill-tags">
+            <span class="stag">Git</span>
+            <span class="stag">GitHub</span>
+            <span class="stag">VS Code</span>
+            <span class="stag">MS Office</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       PROJECTS
+  ═══════════════════════════════════════ -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="fade-up">
+        <div class="s-tag">03 — Work</div>
+        <h2 class="s-title">Featured <em>Project</em></h2>
+        <p class="s-sub">A showcase of my most meaningful engineering work.</p>
+      </div>
+
+      <div class="proj-card fade-up d1">
+        <div class="proj-top">
+          <div>
+            <div class="proj-badge-row">
+              <span class="proj-badge pb-blue">Flutter</span>
+              <span class="proj-badge pb-blue">Dart</span>
+              <span class="proj-badge pb-green">Mobile App</span>
+            </div>
+            <h3 class="proj-title">Fitness Tracking<br /><em>Mobile App</em></h3>
+            <p class="proj-desc">
+              A comprehensive multi-module health companion built with Flutter and Dart, helping users
+              manage workouts, nutrition, sleep, and personal health metrics — all in one seamless experience.
+            </p>
+            <div class="proj-actions">
+              <a href="https://drive.google.com/file/d/1R0yAQOBW0zZWwuZZyER0iASCk4VMTOiH/view"
+                 target="_blank" class="btn-demo">▶ View Demo</a>
+            </div>
+          </div>
+          <div class="proj-number">01</div>
+        </div>
+
+        <div class="proj-features">
+          <div class="feat-item">
+            <div class="feat-num">01</div>
+            <p class="feat-text">BMI &amp; BMR calculation algorithms for personalised health insights</p>
+          </div>
+          <div class="feat-item">
+            <div class="feat-num">02</div>
+            <p class="feat-text">Workout tracking, nutrition planning, sleep monitoring &amp; progress visualisation</p>
+          </div>
+          <div class="feat-item">
+            <div class="feat-num">03</div>
+            <p class="feat-text">SharedPreferences for local data persistence &amp; session management</p>
+          </div>
+          <div class="feat-item">
+            <div class="feat-num">04</div>
+            <p class="feat-text">Dynamic UI with simulated step count, heart rate &amp; calorie tracking</p>
+          </div>
+          <div class="feat-item">
+            <div class="feat-num">05</div>
+            <p class="feat-text">Goal-based exercise recommendations tailored to user activity</p>
+          </div>
+          <div class="feat-item">
+            <div class="feat-num">06</div>
+            <p class="feat-text">Integrated music player to boost engagement &amp; user experience</p>
+          </div>
+        </div>
+
+        <div class="proj-tech">
+          <span class="tech-l">Stack</span>
+          <span class="tech-chip">Flutter</span>
+          <span class="tech-chip">Dart</span>
+          <span class="tech-chip">SharedPreferences</span>
+        </div>
+      </div>
+      <!-- Project 02 -->
+      <div class="proj-card fade-up d2">
+        <div class="proj-top">
+          <div>
+            <div class="proj-badge-row">
+              <span class="proj-badge pb-orange">HTML</span>
+              <span class="proj-badge pb-orange">CSS</span>
+              <span class="proj-badge pb-purple">JavaScript</span>
+              <span class="proj-badge pb-green">Web App</span>
+            </div>
+            <h3 class="proj-title">Portfolio<br /><em>Website</em></h3>
+            <p class="proj-desc">
+              A dynamic personal portfolio built with HTML, CSS, and JavaScript, showcasing expertise,
+              services, and projects with easy access to contact information. Fully responsive design
+              ensures optimal viewing across all devices.
+            </p>
+            <div class="proj-actions">
+              <a href="https://taskeen1315.github.io/portfolio_TaskeenAhmad/" target="_blank" class="btn-demo">🌐 View Live</a>
+            </div>
+          </div>
+          <div class="proj-number">02</div>
+        </div>
+
+        <div class="proj-features">
+          <div class="feat-item">
+            <div class="feat-num">01</div>
+            <p class="feat-text">Dynamic portfolio showcasing expertise, services &amp; projects</p>
+          </div>
+          <div class="feat-item">
+            <div class="feat-num">02</div>
+            <p class="feat-text">Fully responsive design for optimal viewing on all screen sizes</p>
+          </div>
+          <div class="feat-item">
+            <div class="feat-num">03</div>
+            <p class="feat-text">Easy access to contact information &amp; social links</p>
+          </div>
+          <div class="feat-item">
+            <div class="feat-num">04</div>
+            <p class="feat-text">Clean, modern UI built with vanilla HTML, CSS &amp; JavaScript</p>
+          </div>
+        </div>
+
+        <div class="proj-tech">
+          <span class="tech-l">Stack</span>
+          <span class="tech-chip">HTML5</span>
+          <span class="tech-chip">CSS3</span>
+          <span class="tech-chip">JavaScript</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CREDENTIALS
+  ═══════════════════════════════════════ -->
+  <section id="credentials">
+    <div class="wrap">
+      <div class="fade-up">
+        <div class="s-tag">04 — Credentials</div>
+        <h2 class="s-title">Certifications &amp; <em>Interests</em></h2>
+      </div>
+
+      <div class="cred-grid">
+
+        <!-- Certifications -->
+        <div class="fade-left d1">
+          <div class="cred-section-label">Industry Certifications</div>
+          <div class="cert-list">
+
+            <div class="cert-row">
+              <div class="cert-left">
+                <div class="cert-idx">01</div>
+                <div class="cert-info">
+                  <div class="cert-name">Data Science Job Simulation</div>
+                  <div class="cert-org">BCG X</div>
+                </div>
+              </div>
+              <a href="https://www.theforage.com/completion-certificates/SKZxezskWgmFjRvj9/Tcz8gTtprzAS4xSoK_SKZxezskWgmFjRvj9_pzK5a29P9sSQ7vMta_1773125724901_completion_certificate.pdf"
+                 target="_blank" rel="noreferrer" class="cert-link">
+                <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+                <span>View</span>
+              </a>
+            </div>
+
+            <div class="cert-row">
+              <div class="cert-left">
+                <div class="cert-idx">02</div>
+                <div class="cert-info">
+                  <div class="cert-name">Data Analytics Job Simulation</div>
+                  <div class="cert-org">Deloitte</div>
+                </div>
+              </div>
+              <a href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_pzK5a29P9sSQ7vMta_1773126011336_completion_certificate.pdf"
+                 target="_blank" rel="noreferrer" class="cert-link">
+                <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+                <span>View</span>
+              </a>
+            </div>
+
+            <div class="cert-row">
+              <div class="cert-left">
+                <div class="cert-idx">03</div>
+                <div class="cert-info">
+                  <div class="cert-name">ESG Virtual Experience Program</div>
+                  <div class="cert-org">TCS</div>
+                </div>
+              </div>
+              <a href="https://www.theforage.com/completion-certificates/Tata/N8Muuhk6XsXgMTeu2_Tata%20Consultancy%20Services_pzK5a29P9sSQ7vMta_1680499779485_completion_certificate.pdf"
+                 target="_blank" rel="noreferrer" class="cert-link">
+                <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+                <span>View</span>
+              </a>
+            </div>
+
+            <div class="cert-row">
+              <div class="cert-left">
+                <div class="cert-idx">04</div>
+                <div class="cert-info">
+                  <div class="cert-name">Data Visualisation: Business Insights</div>
+                  <div class="cert-org">TATA</div>
+                </div>
+              </div>
+              <a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/ifobHAoMjQs9s6bKS/MyXvBcppsW2FkNYCX_ifobHAoMjQs9s6bKS_yFqJ2mgowTJLQEPR6_1738162121530_completion_certificate.pdf"
+                 target="_blank" rel="noreferrer" class="cert-link">
+                <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+                <span>View</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Hobbies & Knowledge -->
+        <div class="right-col fade-right d2">
+          <div>
+            <div class="cred-section-label">Hobbies &amp; Interests</div>
+            <div class="hobby-grid">
+              <div class="hobby-card"><div class="h-icon">✈️</div><div class="h-name">Travelling</div></div>
+              <div class="hobby-card"><div class="h-icon">🏏</div><div class="h-name">Cricket</div></div>
+              <div class="hobby-card" style="grid-column:span 2"><div class="h-icon">🏸</div><div class="h-name">Badminton</div></div>
+            </div>
+          </div>
+          <div class="knowledge-card">
+            <div class="kn-label">Core Academic Knowledge</div>
+            <div class="kn-items">
+              <span class="kn-tag">Object-Oriented Programming</span>
+              <span class="kn-tag">Database Management System</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════ -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-inner">
+        <div class="contact-glow"></div>
+
+        <p class="contact-eyebrow fade-up">Open to internships &amp; full-time opportunities</p>
+        <h2 class="contact-heading fade-up d1">Let's Build<br /><span>Together</span></h2>
+        <p class="contact-sub fade-up d2">
+          Always excited to collaborate on meaningful projects. Whether it's an internship,
+          freelance role, or just a conversation — let's connect.
+        </p>
+
+        <div class="contact-btns fade-up d3">
+          <a href="mailto:taskeenofficial823@gmail.com" class="btn btn-fill">Send an Email</a>
+          <a href="tel:+919798444823" class="btn btn-outline">Call Me</a>
+          <a href="https://github.com/Taskeen1315" target="_blank" class="btn btn-outline">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/taskeen-ahmad-65a6b522b/" target="_blank" class="btn btn-outline2">LinkedIn ↗</a>
+        </div>
+
+        <div class="divider-line fade-up d4"></div>
+
+        <div class="footer-bottom fade-up d5">
+          <span class="footer-logo">Taskeen Ahmad</span>
+          <div class="footer-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <span class="footer-copy">© 2025 · Crafted with care</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
